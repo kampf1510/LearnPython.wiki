@@ -1,4 +1,4 @@
-**Functions and Methods** (Intermediate)
+**Documentation for Functions and Methods** (Intermediate)
 
 A **function** is code which only runs when you to call it, a function is defined using the def keyword, you can pass functions data/parameters
 
