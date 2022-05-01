@@ -4,4 +4,5 @@ Start your python journey by installing an IDE such as vs code https://code.visu
 
 
 1.) Variables and Datatypes 
+
 2.) Functions and Methods
