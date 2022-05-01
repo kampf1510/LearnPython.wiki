@@ -5,4 +5,4 @@ Start your python journey by installing an IDE such as vs code https://code.visu
 
 1.) Variables and Datatypes [Variables and Data Types Wiki ](https://github.com/kampf1510/LearnPython/wiki/Variables-and-Data-Types)
 
-2.) Functions and Methods
+2.) Functions and Methods [Functions and Methods Wiki](https://github.com/kampf1510/LearnPython/wiki/Functions-and-Methods)
