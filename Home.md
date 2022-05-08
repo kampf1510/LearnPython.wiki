@@ -1,6 +1,10 @@
 Welcome to the LearnPython wiki! 
 
-Start your python journey by installing an IDE such as vs code https://code.visualstudio.com/Download then download or clone this repo locally to start learning python in this order!
+Start your python journey by installing an IDE such as vs code [VS Code Download](https://code.visualstudio.com/Download) then follow this brief guide to clone the remote repo [ Blaine Robertson - Clone a GitHub Repository Using VS Code](https://www.youtube.com/watch?v=pVQCJ6sY8AQ) input this URL in Vs Code when prompted for a repository URL:
+ 
+https://github.com/kampf1510/LearnPython.git 
+
+Start learning python in this order, 
 
 
 1.) Variables and Datatypes [Variables and Data Types Wiki ](https://github.com/kampf1510/LearnPython/wiki/Variables-and-Data-Types)
