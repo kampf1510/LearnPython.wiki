@@ -1,8 +1,11 @@
-Welcome to the LearnPython wiki! 
+**Welcome to the LearnPython wiki!**
 
-Start your python journey by installing an IDE such as vs code [VS Code Download](https://code.visualstudio.com/Download) then follow this brief guide to clone the remote repo [ Blaine Robertson - Clone a GitHub Repository Using VS Code](https://www.youtube.com/watch?v=pVQCJ6sY8AQ) input this URL in Vs Code when prompted for a repository URL:
+* Start your python journey by installing an IDE such as VS Code [VS Code Download](https://code.visualstudio.com/Download) 
+
+* Follow this brief guide to clone the remote repo [ Blaine Robertson - Clone a GitHub Repository Using VS Code](https://www.youtube.com/watch?v=pVQCJ6sY8AQ) input this URL in Vs Code when prompted for a repository URL:
  
 https://github.com/kampf1510/LearnPython.git 
+
 
 Start learning python in this order, 
 
