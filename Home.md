@@ -1,7 +1,7 @@
 # **LearnPython wiki**
 ***
 ***
-## LearnPython Prerequisites:
+### LearnPython Prerequisites:
 Prior to kicking off your python journey do the following steps: 
 ***
 
@@ -13,7 +13,7 @@ https://github.com/kampf1510/LearnPython.git
 ***
 ***
 
-## Start your LearnPython journey in this order:
+### Start your LearnPython journey in this order:
 ***
 
 1.) Variables and Datatypes [Variables and Data Types Wiki ](https://github.com/kampf1510/LearnPython/wiki/Variables-and-Data-Types)
