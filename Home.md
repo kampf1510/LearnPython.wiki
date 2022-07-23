@@ -21,3 +21,5 @@ https://github.com/kampf1510/LearnPython.git
 3.) Functions and Methods [Functions and Methods Wiki](https://github.com/kampf1510/LearnPython/wiki/Functions-and-Methods)
 
 4.) Python Modules [Python Modules](https://github.com/kampf1510/LearnPython/wiki/Python-Modules)
+
+5.) Python Algorithms [Python Algorithms](https://github.com/kampf1510/LearnPython/wiki/Python-Algorithms)
